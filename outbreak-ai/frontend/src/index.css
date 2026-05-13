@@ -1,0 +1,39 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --white: #ffffff;
+  --off-white: #f7f6f3;
+  --cream: #f0ede6;
+  --border: #e8e4dc;
+  --text-primary: #1a1814;
+  --text-secondary: #5c5751;
+  --text-muted: #9b9690;
+  --accent: #c1440e;
+  --accent-light: #f4ece8;
+  --accent-medium: #e8a090;
+  --green: #2d6a4f;
+  --green-light: #e8f4ef;
+  --amber: #b5621e;
+  --amber-light: #fef3e8;
+  --red: #c1440e;
+  --red-light: #fceae4;
+  --shadow-sm: 0 1px 3px rgba(26,24,20,0.06);
+  --shadow-md: 0 4px 16px rgba(26,24,20,0.08);
+  --shadow-lg: 0 12px 40px rgba(26,24,20,0.10);
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--off-white);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+.mono { font-family: 'JetBrains Mono', monospace; }
+.serif { font-family: 'DM Serif Display', serif; }
+
+/* Leaflet fixes */
+.leaflet-container { border-radius: var(--radius); }
